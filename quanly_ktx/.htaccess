@@ -1,0 +1,10 @@
+Options -Indexes
+AddDefaultCharset UTF-8
+
+<FilesMatch "\.(jpg|jpeg|png|gif|webp|pdf|css|js)$">
+    Require all granted
+</FilesMatch>
+
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+</IfModule>
